@@ -1,4 +1,4 @@
-# 📚 Book Recommendation System
+#  Book Recommendation System
 
 A Machine Learning based Book Recommendation System built using Python, Flask, Pandas, NumPy, and Scikit-learn.
 
